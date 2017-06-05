@@ -9,7 +9,7 @@ To get started with creating mods visit the following page: [Getting started](Ge
 ## Table of contents
 [Step 1 - Getting started](Getting-started)
 
-[Step 2 - Creating a simple mod](#)
+[Step 2 - Creating a simple mod](Creating-a-simple-mod)
 
 [Step 3 - Installing the mod](#)
 
