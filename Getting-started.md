@@ -21,8 +21,12 @@ Modding FalloutShelter using FSLoader is done in C#. The game will be modified t
 1. Create a new "Class library" project in Visual Stduio using .NET 3.5
 2. Create a "DLLs" folder in the project and copy the "mscorlib.dll" from the Fallout Shelter "Managed" folder to your new folder
 3. Unload the project (Right click) then edit the project (Right click again)
-4. Add the following code into the first "PropertyGroup" with the "ProjectGuid" in it, like this:
+4. Add the following code into the first "PropertyGroup" with the "ProjectGuid" in it:
+```
+<NoStdLib>True</NoStdLib>
+```
 
+Modified PropertyGroup:
 ```
 <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
