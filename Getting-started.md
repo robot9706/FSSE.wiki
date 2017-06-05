@@ -61,7 +61,7 @@ Modified PropertyGroup example:
 ```
 
 6. Reload the project (Right click).
-7. Add the "FSLoader.dll" and the patched "Assembly-CSharp.dll" to the references.
+7. Add the "FSLoader.dll" and the patched "Assembly-CSharp.dll" to the references, also remove the unnecessary ones (like "Microsoft.CSharp", "System.Data" etc.)
 
 [Next step: Creating a simple mod](#)
 
