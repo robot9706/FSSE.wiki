@@ -11,7 +11,7 @@ To get started with creating mods visit the following page: [Getting started](Ge
 
 [Step 2 - Creating a simple mod](Creating-a-simple-mod)
 
-[Step 3 - Installing the mod](#)
+[Step 3 - Installing the mod](Installing-a-mod)
 
 [FSModTool guide](#)
 
