@@ -1,7 +1,7 @@
 # NOTE: The WIKI is not done yet
 
 ## Getting started with modding
-Modding FalloutShelter using FSLoader is done in C#. The game will be modified to use the FSLoader which will handle different hooks to different methods in the game allowing multiple mods to access the same methods.
+Modding FalloutShelter using FSLoader is done in C#. The game will be modified to use the FSLoader which will handle different hooks to different methods in the game allowing multiple mods to be used at the same time.
 
 ### Requirements
 * An installation of FalloutShelter (Steam or Beth.NET)
