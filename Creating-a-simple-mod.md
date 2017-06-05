@@ -42,6 +42,7 @@ public void Hook_CanDestroyRoom(CallingContext context, Room room)
 ```
 The event is handled ("IsHandled = true") so no FalloutShelter code will be executed, if it's "false" after the hook event is done the hooked method would continue doing it's thing so both mod methods and the original FalloutShelter method is called.
 Because the method is handled the hooked method will return the value of "ReturnValue", so the "CanDestroyRoom" method will always return "true".
+
 6. Build the project.
 
 The complete example mod:
