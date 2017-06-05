@@ -55,5 +55,6 @@ Modding FalloutShelter using FSLoader is done in C#. The game will be modified t
 6. Reload the project (Right click)
 
 ### Useful links
-(FSModTool guide)[#]
-(FSLoader API guide)[#]
+[FSModTool guide](#)
+[FSLoader API guide](#)
+[Mod pack source code](../tree/gh-pages/Mods/ModPack)
