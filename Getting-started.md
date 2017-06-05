@@ -10,23 +10,27 @@ Modding FalloutShelter using FSLoader is done in C#. The game will be modified t
 
 ### Setting up the modding environment
 #### 1) Creating the patched "Assembly-CSharp.dll"
-1. Download the FSLoader toolset using [this link](#)
+In this step the original "Assembly-CSharp.dll" is modified, it is basically prepared for modding. All of the private classes, methods and fields are set to public so modders can access everything then might need.
+
+1. Download the FSLoader toolset using [this link](#).
 2. Open FSModTool and select the "Prepare DLL" tab (Note: If you have FSSE for Windows on your computer you can place the mod tool in the same directory and the mod tool will be able to use the FSSE config to find the installations of the game).
 3. Browse the "Assembly-CSharp.dll" from the "FalloutShelter_Data\Managed" folder.
-4. Create a folder where you will be able to keep files releated to FalloutShelter modding
-5. Create an output file in that folder in the modding tool
-6. Press the "Patch" button (Note: This will take some time, but it only needs to be done once).
+4. Create a folder where you will be able to keep files releated to FalloutShelter modding.
+5. Browse the output path.
+6. Press the "Patch" button (Note: This will take some time, but it only needs to be done once per FalloutShelter version).
 
 #### 2) Creating a VisualStudio project
-1. Create a new "Class library" project in Visual Stduio using .NET 3.5
-2. Create a "DLLs" folder in the project and copy the "mscorlib.dll" from the Fallout Shelter "Managed" folder to your new folder
-3. Unload the project (Right click) then edit the project (Right click again)
-4. Add the following code into the first "PropertyGroup" with the "ProjectGuid" in it:
+This project will hold your mod code and will be loaded by the FSLoader.
+
+1. Create a new "Class library" project in Visual Stduio using .NET 3.5.
+2. Create a "DLLs" folder in the project and copy the "mscorlib.dll" from the Fallout Shelter "Managed" folder to your new folder.
+3. Unload the project (Right click) then edit the project (Right click again).
+4. Add the following code into the "PropertyGroup" which has a "ProjectGuid" in it:
 ```
 <NoStdLib>True</NoStdLib>
 ```
 
-Modified PropertyGroup:
+Modified PropertyGroup example:
 ```
 <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -56,7 +60,10 @@ Modified PropertyGroup:
 </ItemGroup>
 ```
 
-6. Reload the project (Right click)
+6. Reload the project (Right click).
+7. Add the "FSLoader.dll" and the patched "Assembly-CSharp.dll" to the references.
+
+[Next step: Creating a simple mod](#)
 
 ### Useful links
 [FSModTool guide](#)
