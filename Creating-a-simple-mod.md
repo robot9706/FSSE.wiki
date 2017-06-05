@@ -26,15 +26,15 @@ public class ModClassName : Mod
 ```
 ...
 [Hook("ConstructionMgr::CanDestroyRoom(Room)")]
-public void Hook_CanDestroyRoom(CallingContext context, Room room)
+public void Hook_CanDestroyRoom(CallContext context, Room room)
 {
 ...
 ```
-The first parameter of a Hook method is always a "CallingContext" which contains the object which has the hooked method, tells if the hook event is handled and the return object of the hooked method. 
+The first parameter of a Hook method is always a "CallContext" which contains the object which has the hooked method, tells if the hook event is handled and the return object of the hooked method. 
 5. Always return "true" so every room could be destroyed.
 ```
 [Hook("ConstructionMgr::CanDestroyRoom(Room)")]
-public void Hook_CanDestroyRoom(CallingContext context, Room room)
+public void Hook_CanDestroyRoom(CallContext context, Room room)
 {
     context.IsHandled = true;
     context.ReturnValue = true;
@@ -55,7 +55,7 @@ namespace ModPack
     public class ModDestroyEverything : Mod
     {
         [Hook("ConstructionMgr::CanDestroyRoom(Room)")]
-        public void Hook_CanDestroyRoom(CallingContext context, Room room)
+        public void Hook_CanDestroyRoom(CallContext context, Room room)
         {
             context.IsHandled = true;
             context.ReturnValue = true;
