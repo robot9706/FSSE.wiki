@@ -64,4 +64,4 @@ namespace ModPack
 }
 ```
 
-[Next step: Install the mod.](#)
+[Next step: Install the mod.](Installing-a-mod)
