@@ -13,6 +13,10 @@ To get started with creating mods visit the following page: [Getting started](Ge
 
 [Step 3 - Installing the mod](3.-Installing-a-mod)
 
+[Step 4 - Config](4.-Config-file)
+
+[Step 5 (optional) - Automated patching](5.-Automating-(in-VisualStudio))
+
 [FSModTool guide](FSModTool-guide)
 
 [FSLoader info and attributes](FSLoader)
