@@ -28,16 +28,16 @@ The basic usage is: "FSModToolCMD.exe [command] {command parameters} {additional
 
 The following commands are available:
 * "prepare [input file] [output file]". This is the same as the "Prepare DLL" tab in the GUI version.
-* "patch [parameters]/[FSModTool GUI preset path]". This is the same as the "Patcher" tab in the GUI version.
+* "patch [parameters]". This is the same as the "Patcher" tab in the GUI version.
 
-The patch command can be used in two ways:
-* "[FSModTool GUI preset path]": In this case a "*.set" file is used to define all the parameters. This file can be created using the GUI version ("Patcher" tab, Preset button). Example usage: "FSModToolCMD.exe patch C:\FSModding\preset.set".
-* "[parameters]": In this case all the parameters need to be defined:
-1. -in=[input file] Specifies an input file (a prepared Assembly-CSharp.dll).
-2. -out=[output file] The patched output file.
-3. -ref=[reference folder] The folder which contains the dependencies of "Assembly-CSharp.dll" (usually the original "Managed" folder).
-4. -fsloader=[FSLoader.dll] The path to the FSLoader.dll.
-5. -mod=[mod dll] Path to a mod dll. This parameter can be used multiple times. The FSLoader.dll is automatically added to the mod dlls list.
+The patch command parameters:
+* -in=[input file] Specifies an input file (a prepared Assembly-CSharp.dll).
+* -out=[output file] The patched output file.
+* -ref=[reference folder] The folder which contains the dependencies of "Assembly-CSharp.dll" (usually the original "Managed" folder).
+* -fsloader=[FSLoader.dll] The path to the FSLoader.dll.
+* -mod=[mod dll] Path to a mod dll. This parameter can be used multiple times. The FSLoader.dll is automatically added to the mod dlls list.
+* -preset=[preset file]. Load a GUI preset file and overwrite parameters which are already set.
+
 Example: "FSModTool.exe patch -in=C:\Mod\Patched.dll -out=C:\Mod\Out.dll -ref=C:\FS\Managed -fsloader=C:\Mod\FSLoader.dll -mod=C:\Mod\MyMod.dll".
 
 The only additional parameter is "-silent", if this parameter is used no progress report and error reporting will be done.
