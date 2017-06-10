@@ -15,4 +15,6 @@ To get started with creating mods visit the following page: [Getting started](Ge
 
 [FSModTool guide](FSModTool-guide)
 
-[FSLoader API](#)
+[FSLoader info and attributes](FSLoader)
+
+[FSLoader API](FSLoader-API)
