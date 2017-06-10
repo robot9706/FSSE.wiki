@@ -14,6 +14,13 @@ The tool has multiple tabs:
 * Signatures: This tab can be used to find signatures of different methods. These signatures are required for the "Hook" attribute.
 
 #### Patcher tab:
+* Patched assembly: The input file of the patcher, this is the prepared dll done using the "Prepare DLL" tab. (Preparing is only required once per FalloutShelter version)
+* FSLoader.dll: The path to the "FSLoader.dll".
+* Reference folder: Path to the folder which contains the dependecies of the "Assembly-CSharp.dll".
+* Output: The patched output file.
+* Patch files: A list of mods which hooks will be patched in the input file.
+
+This tab is basically used to hook methods in the game to the FSLoader so mods will be able to use it. Hooking is only rqeuired when new methods are required to be hooked to FSLoader. The input file can be an assembly which has hooked methods too, in this case only the new hooks will be patched, so basically the input and output files can be the "Assembly-CSharp.dll" in the "Managed" folder (this can speed up mod development speed).
 
 ### Command line version
 This is the "FSModToolCMD.exe" in the toolset. The tool has a built in parameters guide ("FSModToolCMD.exe ?"). It uses the GUI version so the two versions have to be in the same folder.
