@@ -59,4 +59,4 @@ This page contains methods and classes provided by FSLoader.
 | ------------- | ------------- |
 | FileConfig(string fileName) / ctor | Creates a new JSON based config file. |
 
-All the other methods are the same as in the "[ConfigSection](#configsection)" class.
+All the other methods are the same as the methods of the "[ConfigSection](#configsection)" class.
