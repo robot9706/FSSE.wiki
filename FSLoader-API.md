@@ -5,7 +5,7 @@ This page contains methods and classes provided by FSLoader.
 
 | Class | Description | 
 | ------------- | ------------- |
-| [FSHooks](#FSHooks)     | This is the main mod loader class. |
+| [FSHooks](#fshooks)     | This is the main mod loader class. |
 | FSPaths      | Contains useful paths. |
 | LocalizationManager | Used to add custom texts to the game. |
 | Mod | The mod class. |
