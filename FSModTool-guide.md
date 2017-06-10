@@ -40,4 +40,4 @@ The patch command parameters:
 
 Example: "FSModTool.exe patch -in=C:\Mod\Patched.dll -out=C:\Mod\Out.dll -ref=C:\FS\Managed -fsloader=C:\Mod\FSLoader.dll -mod=C:\Mod\MyMod.dll".
 
-The only additional parameter is "-silent", if this parameter is used no progress report and error reporting will be done.
+The only additional parameter is "-silent", if this parameter is used no progress report and error reporting will be printed to the command line.
