@@ -5,13 +5,13 @@ This page contains methods and classes provided by FSLoader.
 
 | Class | Description | 
 | ------------- | ------------- |
-| [FSHooks](#fshooks)     | This is the main mod loader class. |
-| FSPaths      | Contains useful paths. |
-| LocalizationManager | Used to add custom texts to the game. |
-| Mod | The mod class. |
-| Logger | A basic class for logging. |
-| ConfigSection | A JSON config section. |
-| FileConfig | A custom JSON based config. |
+| [FSHooks](#fshooks) | This is the main mod loader class. |
+| [FSPaths](#fspaths) | Contains useful paths. |
+| [LocalizationManager](#localizationmanager) | Used to add custom texts to the game. |
+| [Mod](#mod) | The mod class. |
+| [Logger](#logger) | A basic class for logging. |
+| [ConfigSection](#configsection) | A JSON config section. |
+| [FileConfig](#fileconfig) | A custom JSON based config. |
 
 ### FSHooks:
 | Field/Method | Description |
@@ -45,7 +45,7 @@ This page contains methods and classes provided by FSLoader.
 | void WriteLine(string line) | Log a line into the file with a leading time formatted as "yyyy/MM/dd HH:mm:s". |
 | void Close() | Closes the log, also called by the "Dispose" method. |
 
-### Config section:
+### ConfigSection:
 | Field/Method | Description |
 | ------------- | ------------- |
 | void SaveConfig() | Saves the owner file of this section. |
@@ -59,4 +59,4 @@ This page contains methods and classes provided by FSLoader.
 | ------------- | ------------- |
 | FileConfig(string fileName) / ctor | Creates a new JSON based config file. |
 
-All the other methods are the same as in the "ConfigSection" class.
+All the other methods are the same as in the "[ConfigSection](#configsection)" class.
