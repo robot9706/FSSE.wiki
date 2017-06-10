@@ -13,6 +13,6 @@ To get started with creating mods visit the following page: [Getting started](Ge
 
 [Step 3 - Installing the mod](3.-Installing-a-mod)
 
-[FSModTool guide](#)
+[FSModTool guide](FSModTool-guide)
 
 [FSLoader API](#)
