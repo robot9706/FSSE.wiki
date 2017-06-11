@@ -23,7 +23,7 @@ The tool has multiple tabs:
 This tab is basically used to hook methods in the game to the FSLoader so mods will be able to use it. Hooking is only required when new methods are required to be hooked to FSLoader. The input file can be an assembly which has hooked methods too, in this case only the new hooks will be patched, so basically the input and output files can be the "Assembly-CSharp.dll" in the "Managed" folder (this can speed up mod development speed).
 
 ### Command line version
-This is the "FSModToolCMD.exe" in the toolset. The tool has a built in parameters guide ("FSModToolCMD.exe ?"). It uses the GUI version so the two versions have to be in the same folder.
+This is the "FSModToolCMD.exe" in the toolset. The tool has a built in parameters guide ("FSModToolCMD.exe ?").
 The basic usage is: "FSModToolCMD.exe [command] {command parameters} {additional parameters}".
 
 The following commands are available:
