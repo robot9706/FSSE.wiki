@@ -19,6 +19,9 @@ This page contains methods and classes provided by FSLoader.
 | static void AttachInstanceHooks(Mod owner, object instance) | Register hooked methods in a non mod object instance. |
 | static void AttachObjectHooks(Mod owner, Type type) | Register hooked methods in a non mod object. |
 | static CallContext DoEvent(object source, string sig, object[] parameters) | Broadcast an event, this method will call hooked methods based on the signature ("sig"). "source" is the value of "This" in the CallContext. The returned CallContext is the result of the event. Custom event signatures start with "FSLOADER". |
+| static string GameVersion | Returns the current version of the game. |
+| static GamePlatform Platform | Returns the current game platform. |
+| static T GetLoadedMod<T>() where T : Mod | Returns a loaded mod with the type T. |
 
 ### FSPaths:
 | Field/Method | Description |
