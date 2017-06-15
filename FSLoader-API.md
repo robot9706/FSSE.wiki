@@ -40,6 +40,7 @@ This page contains methods and classes provided by FSLoader.
 | bool IsEnabled | True if the mod is enabled in the config. |
 | ModInfoAttribute Info | Contains the mod info defined in the ModInfo attribute. |
 | public ConfigSection GetModConfig() | Returns a ConfigSection for the mod. This is located in the config file (in the "mod_configs" section). |
+| virtual void OnInit() | Called after the mod is loaded. |
 
 ### Logger:
 | Field/Method | Description |
