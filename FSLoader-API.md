@@ -57,6 +57,15 @@ This page contains methods and classes provided by FSLoader.
 | T GetValue<T>(string name) where T : struct | Get a primitive value from the section. If it's not present the default value of T will be returned and added to the section. |
 | string GetString(string name) | Get a string from the section, if it's not present the default value will be returned and added to the section. |
 | string GetString(string name, string defaultValue) | Same as "string GetString(string name)" but with a custom default value. |
+| ConfigArray GetSectionArray(string name) | Returns an array, if it's not present a new array will be made. |
+
+### ConfigArray:
+| Field/Method | Description |
+| ------------- | ------------- |
+| [int index] | Access an element of the array. |
+| void Add(ConfigSection section) | Add a new element to the end of the array. |
+| void RemoveAt(int index) | Remove an element at an index. |
+| int Length | Returns the length of the array. |
 
 ### FileConfig:
 | Field/Method | Description |
