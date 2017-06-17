@@ -6,7 +6,7 @@ This wiki focuses on the modding side of the game, using the FSLoader mod manage
 
 To get started with creating mods visit the following page: [Getting started](Getting-started)
 
-If you are a player who would like to use mods instead of creating them follow the next link: [Installing mods](FSModInstaller)
+If you are a player who would like to use mods instead of creating them, follow the next link: [Installing mods](FSModInstaller)
 
 ## Table of contents
 | Modding tutorials | 
