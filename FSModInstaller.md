@@ -1,5 +1,3 @@
-# NOTE: The WIKI is not done yet
-
 ## FSModInstaller
 
 This tool is intended for players. It is capable of installing the FSLoader (mod loader) and mods without any technical knowledge. The supported platforms are Steam and BethNET.
