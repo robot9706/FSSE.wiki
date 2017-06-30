@@ -49,7 +49,7 @@ public void Hook_TestMethod(CallContext context, int someInt)
 ### CallContext
 This object contains info of the source of the hook also controls the hooked method.
 | Field | Description |
-| ------- | ------------ |
+| ------------ | ------------ |
 | This | This is the object which has the hooked method. If the hooked method is static, this field is null. |
 | IsHandled | This field is used to tell if the hooked method is handled by a mod. If it's true that means the method is handled and the hooked method will return. If it's false the hooked method won't return and the original game code will be executed. |
 | ReturnValue | If "IsHandled" is true the value of this field will be returned. |
