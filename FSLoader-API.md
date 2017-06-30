@@ -1,5 +1,3 @@
-# NOTE: The WIKI is not done yet
-
 ## FSLoader API
 This page contains methods and classes provided by FSLoader.
 
