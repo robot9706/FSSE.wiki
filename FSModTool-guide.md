@@ -30,13 +30,14 @@ The following commands are available:
 * "prepare [input file] [output file]". This is the same as the "Prepare DLL" tab in the GUI version.
 * "patch [parameters]". This is the same as the "Patcher" tab in the GUI version.
 
-The patch command parameters:
-* -in=[input file] Specifies an input file (a prepared Assembly-CSharp.dll).
-* -out=[output file] The patched output file.
-* -ref=[reference folder] The folder which contains the dependencies of "Assembly-CSharp.dll" (usually the original "Managed" folder).
-* -fsloader=[FSLoader.dll] The path to the FSLoader.dll.
-* -mod=[mod dll] Path to a mod dll. This parameter can be used multiple times. The FSLoader.dll is automatically added to the mod dlls list.
-* -preset=[preset file]. Load a GUI preset file and overwrite parameters which are already set.
+| Parameter | Description | 
+| ------------- | ------------- |
+| -in=[input file] | Specifies an input file (a prepared Assembly-CSharp.dll). |
+| -out=[output file] | The patched output file. |
+| -ref=[reference folder] | The folder which contains the dependencies of "Assembly-CSharp.dll" (usually the original "Managed" folder). |
+| -fsloader=[FSLoader.dll] | The path to the FSLoader.dll. |
+| -mod=[mod dll] | Path to a mod dll. This parameter can be used multiple times. The FSLoader.dll is automatically added to the mod dlls list. |
+| -preset=[preset file] | Load a GUI preset file and overwrite parameters which are already set. |
 
 Example: "FSModTool.exe patch -in=C:\Mod\Patched.dll -out=C:\Mod\Out.dll -ref=C:\FS\Managed -fsloader=C:\Mod\FSLoader.dll -mod=C:\Mod\MyMod.dll".
 
