@@ -7,7 +7,7 @@ This tool is intended for players. It is capable of installing the FSLoader (mod
 ### How to install a mod?
 1. Download FSModInstaller using [this](#)link.
 2. Download the mod you want to install (it should be a DLL file).
-3. Start the FSModInstaller.
+3. Start FSModInstaller.
 4. Locate the FalloutShelter installation folder you want to mod. (For example: "C:\Program Files (x86)\Bethesda.net Launcher\games\FalloutShelter" or "D:\Program Files (x86)\Steam\SteamApps\common\Fallout Shelter").
 5. Browse this path in the installer (or just drag and drop the game folder into the text box).
 6. Add the mods you want to install (or just drag and drop them).
