@@ -41,7 +41,7 @@ public class TargetClass
 public void Hook_TestMethod(CallContext context, int someInt)
 {
     context.IsHandled = true;
-    context.ReturnValue = true;
+    context.ReturnValue = (someInt + 20);
 }
 ...
 ```
