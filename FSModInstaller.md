@@ -5,7 +5,7 @@
 This tool is intended for players. It is capable of installing the FSLoader (mod loader) and mods without any technical knowledge. The supported platforms are Steam and BethNET.
 
 ### How to install a mod?
-1. Download FSModInstaller using [this](#)link.
+1. Download FSModInstaller using [this](https://github.com/robot9706/FSSE/raw/gh-pages/Download/FSModInstaller.zip) link.
 2. Download the mod you want to install (it should be a DLL file).
 3. Start FSModInstaller.
 4. Locate the FalloutShelter installation folder you want to mod. (For example: "C:\Program Files (x86)\Bethesda.net Launcher\games\FalloutShelter" or "D:\Program Files (x86)\Steam\SteamApps\common\Fallout Shelter").
