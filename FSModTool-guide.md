@@ -1,5 +1,3 @@
-# NOTE: The WIKI is not done yet
-
 ## FSModTool
 FSModTool is a tool intended for modders, it has basic features to prepare files for modding, install mods with control over the process, check modded assembly metadata and find signatures for hooks.
 There are two versions: the GUI and the command line.
