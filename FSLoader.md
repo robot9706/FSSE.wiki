@@ -1,5 +1,3 @@
-# NOTE: The WIKI is not done yet
-
 ## FSLoader
 FSLoader (or FalloutShelter mod loader) is a library which loads mods and handles hooks patched into the game. The hooks can be used by mods to change the behaviour of the game or even add new content. 
 
