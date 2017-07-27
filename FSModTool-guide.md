@@ -34,8 +34,8 @@ The following commands are available:
 | -out=[output file] | The patched output file. |
 | -ref=[reference folder] | The folder which contains the dependencies of "Assembly-CSharp.dll" (usually the original "Managed" folder). |
 | -fsloader=[FSLoader.dll] | The path to the FSLoader.dll. |
-| -mod=[mod dll] | Path to a mod dll. This parameter can be used multiple times. The FSLoader.dll is automatically added to the mod dlls list. |
-| -preset=[preset file] | Load a GUI preset file and overwrite parameters which are already set. |
+| -mod=[mod dll] | Path to a mod dll which is needed to be installed. This parameter can be used multiple times. The FSLoader.dll is automatically added to the mod dlls list. |
+| -preset=[preset file] | Load a GUI preset file and overwrite parameters which are already set (but adding new mods using the "-mod" parameter is still possible). |
 
 Example: "FSModTool.exe patch -in=C:\Mod\Patched.dll -out=C:\Mod\Out.dll -ref=C:\FS\Managed -fsloader=C:\Mod\FSLoader.dll -mod=C:\Mod\MyMod.dll".
 
