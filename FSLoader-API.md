@@ -47,6 +47,7 @@ This page contains methods and classes provided by FSLoader.
 | void WriteLine(string line) | Log a line into the file with a leading time formatted as "yyyy/MM/dd HH:mm:s". |
 | void Close() | Closes the log, also called by the "Dispose" method. |
 
+TODO: Config is pretty confusing, need a better way to do this.
 ### ConfigSection:
 | Field/Method | Description |
 | ------------- | ------------- |
